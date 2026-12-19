@@ -1,16 +1,24 @@
-## Hi there 👋
+# Johnathan Josephs
 
-<!--
-**josephsj3/josephsj3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Compliance professional helping small RIAs, broker-dealers, fintechs, and regulated firms build practical compliance programs.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Compliance program design and gap reviews
+- AML and KYC program support
+- Privacy, DSAR, and data governance workflows
+- AI governance policies and controls
+- Vendor risk and third party oversight
+- Exam readiness and policies and procedures cleanup
+
+## Background
+
+- Regulatory and compliance experience across securities, banking, telecommunications, and data
+- CCEP certified
+- Fordham Law MSL, Rider University BA
+
+## Work with me
+
+Available for contract, fractional, and project based compliance consulting.
+
+Contact: johnathanpjosephs@gmail.com
