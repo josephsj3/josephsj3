@@ -1,5 +1,7 @@
 # Johnathan Josephs
 
+PATJO Compliance Services
+
 Compliance professional helping small RIAs, broker-dealers, fintechs, and regulated firms build practical compliance programs.
 
 ## What I do
