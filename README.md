@@ -11,6 +11,14 @@ Compliance professional helping small RIAs, broker-dealers, fintechs, and regula
 - Vendor risk and third party oversight
 - Exam readiness and policies and procedures cleanup
 
+## Compliance toolkits
+
+- [Registered Investment Advisor Marketing Materials Compliance Toolkit](https://github.com/josephsj3/ria-marketing-materials-compliance-toolkit) - SEC marketing rule, testimonials and endorsements, performance advertising, hypothetical performance, third party ratings, and recordkeeping checklists for registered investment advisers.
+- [Fund Offering Document Toolkit](https://github.com/josephsj3/fund-offering-document-toolkit) - Offering document, PPM, fund launch, CFTC, and SEC compliance checklists.
+- [AML and KYC Toolkit](https://github.com/josephsj3/aml-kyc-toolkit) - Customer identification, beneficial ownership, sanctions screening, transaction monitoring, and SAR escalation checklists.
+- [AI Governance and Privacy Toolkit](https://github.com/josephsj3/ai-governance-privacy-toolkit) - AI governance, privacy, and DSAR checklists.
+- [Risk Assessment Toolkit](https://github.com/josephsj3/risk-assessment-toolkit) - Compliance risk assessment, control mapping, RCSA, and risk register checklists.
+
 ## Background
 
 - Regulatory and compliance experience across securities, banking, telecommunications, and data
