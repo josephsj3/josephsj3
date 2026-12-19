@@ -14,7 +14,7 @@ Compliance professional helping small RIAs, broker-dealers, fintechs, and regula
 ## Background
 
 - Regulatory and compliance experience across securities, banking, telecommunications, and data
-- CCEP certified
+- CCEP certified: https://bcert.me/vrdlwayei
 - Fordham Law MSL, Rider University BA
 
 ## Work with me
