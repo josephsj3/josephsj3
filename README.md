@@ -34,3 +34,7 @@ Compliance professional helping small RIAs, broker-dealers, fintechs, and regula
 Available for contract, fractional, and project based compliance consulting.
 
 Contact: johnathanpjosephs@gmail.com
+
+## AI skill set
+
+AI governance, AI compliance, AI implementation, and AI agent training for regulated compliance reviews, including SEC Bad Actor review, CFTC and NFA training, SEC Rule 206(4)-1 reviews, NFA annual review, and SEC Marketing Materials review.
